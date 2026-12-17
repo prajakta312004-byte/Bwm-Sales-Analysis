@@ -1,7 +1,7 @@
 # 🚗 BMW Sales Data Analysis (2025–2026) | SQL Project
 
 ## 📌 Project Overview
-This project analyzes **BMW sales data from 2010 to 2024** using SQL.  
+This project analyzes **BMW sales data from 2025 to 2026** using SQL.  
 The dataset contains 50,000 records with details such as **model, year, region, fuel type, price, sales volume, mileage, and transmission**.  
 
 The goal of this project is to:
