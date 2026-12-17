@@ -1,4 +1,4 @@
-# 🚗 BMW Sales Data Analysis (2010–2024) | SQL Project
+# 🚗 BMW Sales Data Analysis (2025–2026) | SQL Project
 
 ## 📌 Project Overview
 This project analyzes **BMW sales data from 2010 to 2024** using SQL.  
